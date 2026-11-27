@@ -1,3 +1,3 @@
 # Light Savings
 
-[Star Defender](StarDefender.html)
+[Star Defender](https://lightsavings.github.io/StarDefender.html)
